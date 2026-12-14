@@ -1,0 +1,10 @@
+project: savantenvs/KytyPS5
+target: fuzz_ajm_parse
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_ajm_parse/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_ajm_parse
+    libfuzzer: true
+    timeout: 5

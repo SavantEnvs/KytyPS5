@@ -1,0 +1,10 @@
+project: savantenvs/KytyPS5
+target: fuzz_param_sfo
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_param_sfo/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_param_sfo
+    libfuzzer: true
+    timeout: 5

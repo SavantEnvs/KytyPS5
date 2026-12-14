@@ -1,0 +1,10 @@
+project: savantenvs/KytyPS5
+target: fuzz_png_dec
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_png_dec/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_png_dec
+    libfuzzer: true
+    timeout: 5

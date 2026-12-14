@@ -1,0 +1,10 @@
+project: savantenvs/KytyPS5
+target: fuzz_trophy_package
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_trophy_package/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_trophy_package
+    libfuzzer: true
+    timeout: 5

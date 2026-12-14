@@ -1,0 +1,10 @@
+project: savantenvs/KytyPS5
+target: fuzz_eh_frame
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_eh_frame/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_eh_frame
+    libfuzzer: true
+    timeout: 5

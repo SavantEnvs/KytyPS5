@@ -1,0 +1,10 @@
+project: savantenvs/KytyPS5
+target: fuzz_ngs2_waveform
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_ngs2_waveform/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_ngs2_waveform
+    libfuzzer: true
+    timeout: 5
